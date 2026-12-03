@@ -1,0 +1,1 @@
+{"capability_id": "guard-freshness-of-reference-state", "end_reason": "fired", "event_id": "0a809de5-7278-4eb2-a7d1-a797fa96a16c", "id": "51b1d8e8-7c76-454a-9539-a82da807107a", "kind": "operation", "observed_at": "2026-11-03T13:42:41+00:00", "schema_version": 1, "wait_count": 0}

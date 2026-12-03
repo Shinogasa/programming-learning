@@ -1,0 +1,1 @@
+{"capability_id": "decision.guard-detection-scope-false-positive-vs-miss", "end_reason": "fired", "event_id": "99f0ba71-0484-428d-bfec-8483aa5cdd41", "id": "5ea85cf2-735f-43bb-8d6f-e344af2f073f", "kind": "operation", "observed_at": "2026-11-20T01:20:11.941706+00:00", "schema_version": 1, "wait_count": 0}

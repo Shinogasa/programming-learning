@@ -1,0 +1,1 @@
+{"capability_id": "decision.single-source-for-remediation-text", "end_reason": "completed", "event_id": "4992e012-4e99-4a75-9871-2c626a93fd00", "id": "98e961a1-8e98-40fd-9070-ab537331b870", "kind": "operation", "observed_at": "2026-11-18T13:06:19.465492+00:00", "schema_version": 1, "wait_count": 3}

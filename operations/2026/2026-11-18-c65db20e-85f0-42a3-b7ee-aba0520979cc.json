@@ -1,0 +1,1 @@
+{"capability_id": "go.canonicalize-percent-encoded-url-for-dedup", "end_reason": "fired", "event_id": "0953fa49-ce1b-447c-929b-541259c846d6", "id": "c65db20e-85f0-42a3-b7ee-aba0520979cc", "kind": "operation", "observed_at": "2026-11-18T14:05:18.301986+00:00", "schema_version": 1, "wait_count": 0}

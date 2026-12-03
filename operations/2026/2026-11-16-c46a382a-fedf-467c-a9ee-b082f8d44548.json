@@ -1,0 +1,1 @@
+{"capability_id": "decision.shared-vs-dedicated-state-store", "end_reason": "fired", "event_id": "12734b75-c663-4345-b3b6-ff9c1a29c16e", "id": "c46a382a-fedf-467c-a9ee-b082f8d44548", "kind": "operation", "observed_at": "2026-11-16T09:16:48.326699+00:00", "schema_version": 1, "wait_count": 0}

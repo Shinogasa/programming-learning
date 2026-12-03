@@ -1,0 +1,1 @@
+{"capability_id": "code.go-integration-test-with-db-and-mocks", "end_reason": "completed", "event_id": "dde7ceff-6a33-465f-997c-ea6a042ad0ac", "id": "564075de-04f1-474b-b09e-2d61bb968659", "kind": "operation", "observed_at": "2026-11-05T07:00:00+00:00", "schema_version": 1, "wait_count": 8}

@@ -1,0 +1,1 @@
+{"capability_id": "design.parallel-hook-ordering-boundary", "end_reason": "started", "event_id": "1895b5b3-cd66-454d-8662-e68c88afdbf2", "id": "58784243-b79d-457b-918d-edecd9b4e3e3", "kind": "operation", "observed_at": "2026-11-02T00:00:00+00:00", "schema_version": 1, "wait_count": 0}

@@ -1,0 +1,1 @@
+{"capability_id": "decision.single-source-for-remediation-text", "end_reason": "fired", "event_id": "4992e012-4e99-4a75-9871-2c626a93fd00", "id": "6fe7d55b-8841-4e20-b7b1-d3ddb1bc206f", "kind": "operation", "observed_at": "2026-11-18T12:21:13.819572+00:00", "schema_version": 1, "wait_count": 0}

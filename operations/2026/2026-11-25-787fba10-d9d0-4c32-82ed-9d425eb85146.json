@@ -1,0 +1,1 @@
+{"capability_id": "code.go-investigate-race-between-batches", "end_reason": "started", "event_id": "0c686045-48f1-4afb-b78b-27f736dfaecc", "id": "787fba10-d9d0-4c32-82ed-9d425eb85146", "kind": "operation", "observed_at": "2026-11-25T03:07:30.629363+00:00", "schema_version": 1, "wait_count": 0}

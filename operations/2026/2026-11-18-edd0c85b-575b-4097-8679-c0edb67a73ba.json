@@ -1,0 +1,1 @@
+{"capability_id": "decision.enforcing-ordering-instruction", "end_reason": "completed", "event_id": "031c3a3d-2946-4ad6-959c-52891d8099c5", "id": "edd0c85b-575b-4097-8679-c0edb67a73ba", "kind": "operation", "observed_at": "2026-11-18T10:05:45.097146+00:00", "schema_version": 1, "wait_count": 2}
