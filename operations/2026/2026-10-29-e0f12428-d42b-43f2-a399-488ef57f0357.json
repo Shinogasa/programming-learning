@@ -1,0 +1,1 @@
+{"capability_id": "decision.secret-exposure-guard-strategy", "end_reason": "completed", "event_id": "f2917224-95d1-441f-b5fd-9af2ee3033f3", "id": "e0f12428-d42b-43f2-a399-488ef57f0357", "kind": "operation", "observed_at": "2026-10-29T14:43:25+00:00", "schema_version": 1, "wait_count": 2}

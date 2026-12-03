@@ -1,0 +1,1 @@
+{"capability_id": "decision.build-location-across-trust-boundary", "end_reason": "fired", "event_id": "c3ed7b10-ccf2-4a5a-9ece-8993a810830b", "id": "148a764a-209c-4c8d-af2f-cc0a002f67be", "kind": "operation", "observed_at": "2026-11-25T01:40:39.601505+00:00", "schema_version": 1, "wait_count": 0}

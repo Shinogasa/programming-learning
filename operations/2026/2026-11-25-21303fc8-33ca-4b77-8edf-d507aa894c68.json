@@ -1,0 +1,1 @@
+{"capability_id": "investigate.go-api-4xx-error-origin-from-logs", "end_reason": "fired", "event_id": "5dec64f6-97dd-47c1-953a-440589bb9fa8", "id": "21303fc8-33ca-4b77-8edf-d507aa894c68", "kind": "operation", "observed_at": "2026-11-25T02:58:30.208095+00:00", "schema_version": 1, "wait_count": 0}

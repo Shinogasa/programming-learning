@@ -1,0 +1,1 @@
+{"capability_id": "go.decode-legacy-charset-percent-encoded-path", "end_reason": "fired", "event_id": "fd980bdd-e256-4c25-bbfd-a432fa6e7f4d", "id": "47da148d-c054-4e2b-8b4c-e49e5a5ccde9", "kind": "operation", "observed_at": "2026-11-18T01:27:01.547747+00:00", "schema_version": 1, "wait_count": 0}

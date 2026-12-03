@@ -1,0 +1,1 @@
+{"capability_id": "decision.secret-exposure-guard-strategy", "end_reason": "fired", "event_id": "f2917224-95d1-441f-b5fd-9af2ee3033f3", "id": "ad872ee9-80f3-4034-aefa-21d2cb825ef6", "kind": "operation", "observed_at": "2026-10-29T14:40:12+00:00", "schema_version": 1, "wait_count": 0}

@@ -1,0 +1,1 @@
+{"capability_id": "decision.enforcing-ordering-instruction", "end_reason": "fired", "event_id": "031c3a3d-2946-4ad6-959c-52891d8099c5", "id": "50ae5bc5-8e37-411e-8d7f-9b23c0431bd5", "kind": "operation", "observed_at": "2026-11-18T10:03:26.378262+00:00", "schema_version": 1, "wait_count": 0}

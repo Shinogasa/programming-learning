@@ -1,0 +1,1 @@
+{"capability_id": "decision.in-use-resource-deletion-policy", "end_reason": "fired", "event_id": "4d957451-b835-4d18-83a5-f9d07b7cc704", "id": "2fd44a7a-2f36-4d6c-82bb-867f17aa36b8", "kind": "operation", "observed_at": "2026-11-15T08:34:28.012479+00:00", "schema_version": 1, "wait_count": 0}

@@ -1,0 +1,1 @@
+{"capability_id": "decision.schema-on-write-vs-schema-on-read", "end_reason": "fired", "event_id": "9e298680-ee40-4488-8553-0b213508ccab", "id": "63dd857e-ff42-439a-bbaa-c7319ab45fd7", "kind": "operation", "observed_at": "2026-12-02T15:26:17.605628+00:00", "schema_version": 1, "wait_count": 0}

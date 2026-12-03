@@ -1,0 +1,1 @@
+{"capability_id": "decision.untestable-platform-api-vs-owned-pipeline", "end_reason": "completed", "event_id": "26342da2-27e8-4e80-a05b-82e026c50bdb", "id": "47c2b406-6163-42f0-93ee-f2ff7f18ad6a", "kind": "operation", "observed_at": "2026-11-16T03:04:35.922809+00:00", "schema_version": 1, "wait_count": 2}

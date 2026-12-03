@@ -1,0 +1,1 @@
+{"capability_id": "review-completion-gate-before-registration", "end_reason": "ai_takeover", "event_id": "1ad708a9-5a5e-441d-9a77-203bc7c533fa", "id": "a66f61e6-9072-4225-b47d-060da1d6e8bc", "kind": "operation", "observed_at": "2026-11-10T13:20:01+00:00", "schema_version": 1, "wait_count": 0}

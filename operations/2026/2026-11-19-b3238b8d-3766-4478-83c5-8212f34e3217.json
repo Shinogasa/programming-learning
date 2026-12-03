@@ -1,0 +1,1 @@
+{"capability_id": "decision.schema-on-write-vs-schema-on-read", "end_reason": "completed", "event_id": "2faf1294-a326-42c6-b8ac-faacb8bf095f", "id": "b3238b8d-3766-4478-83c5-8212f34e3217", "kind": "operation", "observed_at": "2026-11-19T09:20:55.986533+00:00", "schema_version": 1, "wait_count": 2}

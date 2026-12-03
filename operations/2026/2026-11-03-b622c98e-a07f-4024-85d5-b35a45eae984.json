@@ -1,0 +1,1 @@
+{"capability_id": "agent-guardrail-procedure-vs-mechanism", "end_reason": "fired", "event_id": "87fc714c-ff88-479e-9e06-6152537b4147", "id": "b622c98e-a07f-4024-85d5-b35a45eae984", "kind": "operation", "observed_at": "2026-11-03T13:35:31+00:00", "schema_version": 1, "wait_count": 0}

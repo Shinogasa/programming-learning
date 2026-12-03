@@ -1,0 +1,1 @@
+{"capability_id": "decision.fix-missing-dependency-at-consumer-or-distributor", "end_reason": "completed", "event_id": "523fc4fb-a49e-4e44-9780-014938b81820", "id": "63c2353f-0ca4-4cbf-b7b0-0b5cb540ce56", "kind": "operation", "observed_at": "2026-11-11T05:48:52.857409+00:00", "schema_version": 1, "wait_count": 2}

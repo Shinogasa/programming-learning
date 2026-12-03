@@ -1,0 +1,1 @@
+{"capability_id": "code.go-refactor-under-existing-tests", "end_reason": "started", "event_id": "62e3551a-cd41-4adc-b041-8706833abcf7", "id": "33927b08-f102-42a3-b3a5-15b2eed65e49", "kind": "operation", "observed_at": "2026-11-09T01:00:00+00:00", "schema_version": 1, "wait_count": 0}
